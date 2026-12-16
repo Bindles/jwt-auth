@@ -27,12 +27,6 @@ Not on crates.io yet. Use a git dependency:
 jwt-auth = { git = "https://github.com/Bindles/jwt-auth" }
 ```
 
-Path dependency inside this workspace:
-
-Enable the optional axum bearer extractor:
-
-Not on crates.io yet.
-
 Default dependencies: `hmac`, `sha2`, `base64`, `serde`, `serde_json`, `thiserror`.
 
 ## Quick start
